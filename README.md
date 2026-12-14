@@ -45,17 +45,17 @@
 | mandatory | 312 | 14 | 10 |
 | informational | 257 | 15 | 19 |
 
+*Превью разметки train*
 ![Превью разметки train](reports/figures/preview_train.jpg)
 
-*Превью разметки train*
-
-![Превью разметки val](reports/figures/preview_val.jpg)
 
 *Превью разметки val*
+![Превью разметки val](reports/figures/preview_val.jpg)
 
-![Превью разметки test](reports/figures/preview_test.jpg)
 
 *Превью разметки test*
+![Превью разметки test](reports/figures/preview_test.jpg)
+
 
 ![Рисунок 1. Распределение размеров рамок](reports/figures/07_box_size_hist.png)
 
