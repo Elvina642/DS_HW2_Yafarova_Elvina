@@ -109,8 +109,12 @@ pip install -r requirements.txt
 
 ## Датасет
 
-Готовый набор в формате YOLO: `data/signs_yolo/` (`data.yaml`, images, labels). 
-Архив: `data/signs_yolo.zip`.
+Готовый набор лежит архивом `data/signs_yolo.zip`. Распакуйте в `data/signs_yolo/`:
+
+```bash
+mkdir -p data/signs_yolo
+unzip data/signs_yolo.zip -d data/signs_yolo
+```
 
 Сборка из пула разметки:
 
