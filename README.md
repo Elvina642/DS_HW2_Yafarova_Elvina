@@ -309,7 +309,7 @@ Run: `y11n_seed0`. Полный список параметров: `runs/y11n_se
 
 Видео около 45 секунд с рамками и уверенностью модели: склейка двух роликов с Pexels, инференс `yolo11n`, `imgsz=1024`, `conf=0.25`.
 
-Ссылка: **[вставь URL]** — GitHub Release с файлом `demo_dashcam_45s.avi`.
+Ссылка: [demo_dashcam_45s.avi](https://github.com/Elvina642/yolo-traffic-sign-detection/releases/download/v1.0-demo/demo_dashcam_45s.avi) ([страница релиза](https://github.com/Elvina642/yolo-traffic-sign-detection/releases/tag/v1.0-demo)).
 
 Источники исходного видео:
 - https://www.pexels.com/video/dash-cam-view-of-the-road-5921059/
